@@ -1,4 +1,4 @@
-# The Prediction Paradox: AI vs Ancient Wisdom
+# The Prediction Paradox: AI vs Pattern Recognition without Causality
 
 ## Concept & Purpose
 This project is a scientific demonstration designed to illustrate a critical concept in modern data science and philosophy of science:
