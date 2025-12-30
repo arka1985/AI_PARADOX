@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Prediction Paradox: AI vs Ancient Wisdom</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Cinzel:wght@400;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <header class="main-header">
+        <h1>The Prediction Paradox</h1>
+        <p class="subtitle">Exploring the Convergence of <span class="mystic-text">Ancient Wisdom</span> and <span
+                class="tech-text">Artificial Intelligence</span></p>
+    </header>
+
+    <main class="app-container">
+
+        <!-- Controls -->
+        <section class="control-panel glass-panel">
+            <div class="input-group">
+                <label>Subject ID / Name</label>
+                <input type="text" placeholder="Enter Name" id="userName">
+            </div>
+            <div class="input-group">
+                <label>Biological Age</label>
+                <input type="number" placeholder="25" id="userAge">
+            </div>
+            <button id="scanBtn" class="primary-btn">
+                <span class="btn-content">INITIATE ANALYSIS</span>
+                <div class="btn-glitch"></div>
+            </button>
+        </section>
+
+        <!-- Split View -->
+        <div class="comparison-view">
+
+            <!-- Side A: Palmistry -->
+            <section class="view-panel palmistry-panel glass-panel" id="palmistrySection">
+                <div class="panel-header">
+                    <h2><i class="fa-solid fa-hand-sparkles"></i> Chiromancy</h2>
+                    <span class="badge mystic">Traditional</span>
+                </div>
+
+                <div class="visualizer-container">
+                    <div class="hand-overlay mystic-hand" id="mysticHand">
+                        <!-- Custom SVG Hand -->
+                        <img src="hand.svg" alt="Hand Map" class="hand-img">
+                        <div class="scan-line mystic-scan"></div>
+                        <div class="hotspots">
+                            <div class="hotspot life-line" data-feature="Life Line"></div>
+                            <div class="hotspot head-line" data-feature="Head Line"></div>
+                            <div class="hotspot heart-line" data-feature="Heart Line"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="output-log" id="mysticOutput">
+                    <p class="placeholder-text">Awaiting cosmic alignment...</p>
+                </div>
+            </section>
+
+            <!-- Divider -->
+            <div class="divider">
+                <div class="line"></div>
+                <div class="vs-badge">VS</div>
+                <div class="line"></div>
+            </div>
+
+            <!-- Side B: AI -->
+            <section class="view-panel ai-panel glass-panel" id="aiSection">
+                <div class="panel-header">
+                    <h2><i class="fa-solid fa-brain"></i> Predictive AI</h2>
+                    <span class="badge tech">Modern</span>
+                </div>
+
+                <div class="visualizer-container">
+                    <div class="hand-overlay tech-hand" id="techHand">
+                        <!-- Same SVG, different styling -->
+                        <img src="hand.svg" alt="Hand Map" class="hand-img filter-tech">
+                        <div class="scan-line tech-scan"></div>
+                        <canvas id="techOverlayCanvas"></canvas>
+                    </div>
+                </div>
+
+                <div class="output-log" id="techOutput">
+                    <p class="placeholder-text">System initializing. Neural net standby...</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Purpose & Disclaimer -->
+        <section class="info-section glass-panel">
+            <div class="disclaimer-box">
+                <h4><i class="fa-solid fa-triangle-exclamation"></i> CRITICAL SCIENTIFIC DISCLAIMER</h4>
+                <p>
+                    <strong>"Without Scientific Causal Understanding and Robust Research Methodology, there is no
+                        difference between AI/ML based predictive analytics and Random Guessing."</strong>
+                    <br><br>
+                    This application is for <strong>educational demonstration only</strong>. It illustrates that
+                    applying AI/ML to a dataset (like palm lines) without a biologically plausible mechanism yields
+                    results that are scientifically indistinguishable from Fortune Telling, Astrology, or Palmistry.
+                    <br><br>
+                    <strong>This tool does not provide actual predictions.</strong> It serves as a critique of "Black
+                    Box" science, not as a functional product.
+                    <br><br>
+                    <strong>Note:</strong> This demonstration is strictly for educational purposes regarding scientific
+                    methodology. <strong>It is not intended to hurt, disrespect, or challenge anyone's personal beliefs,
+                        perceptions, or cultural practices.</strong> We fully respect individual freedom of belief.
+                </p>
+            </div>
+
+            <hr class="separator">
+
+            <div class="purpose-content">
+                <h3><i class="fa-solid fa-scale-balanced"></i> The Scientific Rationality</h3>
+                <p>
+                    This demo proves a fundamental point in data science: <strong>Correlation ≠ Causation.</strong>
+                </p>
+                <ul>
+                    <li>
+                        <strong>The Palmistry Approach:</strong> Uses mystical frameworks to link physical patterns
+                        (lines) to life events. Science rejects this due to lack of mechanism.
+                    </li>
+                    <li>
+                        <strong>The "Bad AI" Approach:</strong> Uses mathematical frameworks to link the <em>same</em>
+                        physical patterns to <em>same</em> life events.
+                    </li>
+                </ul>
+                <div class="conclusion-box">
+                    <p>
+                        <strong>The Verdict:</strong> If an AI predicts your future based on your palm lines, it is not
+                        "Advanced Science"—it is <strong>Digital Superstition</strong>.
+                        True science requires a <em>robust methodology</em> and a <em>causal understanding</em> of the
+                        underlying biology. without which, AI is just a modern crystal ball.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
